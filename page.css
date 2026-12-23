@@ -1,0 +1,36 @@
+/* Same colours as the Stealthy Games website. --bg is the exact background of the ninja picture, so it has no visible edge. */
+:root{--bg:#051f0f;--deep:#020d06;--line:#1f6b40;--edge:rgba(98,230,160,.28);--mint:#62e6a0;--mint-d:#1f8a57;--glow:rgba(98,230,160,.4);
+--text:#eaf9ef;--soft:#a3cbb2;--red:#ff705c;--head:Bahnschrift,"DIN Alternate","Arial Narrow",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--deep)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:400 17px/1.55 "Segoe UI",system-ui,sans-serif;color:var(--text);background:linear-gradient(var(--bg) 60%,var(--deep)) fixed}
+main{flex:1;display:grid;justify-items:center;align-content:center;text-align:center;padding:24px 20px 40px}
+.ninja{width:min(320px,68vw,38vh);-webkit-mask:radial-gradient(closest-side,#000 80%,transparent);mask:radial-gradient(closest-side,#000 80%,transparent)}
+h1{font:700 clamp(2.1rem,6.4vw,4rem)/1.05 var(--head);margin:8px 0 12px;text-wrap:balance}
+h1 em{font-style:normal;font-size:1rem;vertical-align:middle;background:var(--red);color:var(--deep);border-radius:5px;padding:4px 8px}
+.lead{margin:0 0 24px;max-width:46ch;color:var(--soft)}
+.btn{display:inline-block;border:0;border-radius:9px;background:linear-gradient(#8af4bd,var(--mint));color:#02240f;box-shadow:0 5px 0 var(--mint-d);font:700 1.3rem/1.1 var(--head);padding:.72em 1.4em;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--mint-d)}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn.plain{background:#0b2f1a;color:var(--text);box-shadow:0 5px 0 var(--line),inset 0 0 0 2px var(--line)}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+#result{width:min(560px,100%)}
+#result:not(:empty){margin-top:26px}
+#result p{margin:0 0 14px}
+.link{display:block;overflow-wrap:anywhere;padding:12px 14px;margin:0 0 18px;border:1px solid var(--edge);border-radius:9px;background:var(--deep);color:var(--mint)}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.row .btn{font-size:1.1rem}
+.status{display:inline-flex;align-items:center;gap:9px;margin:28px 0 0;font-weight:600;color:var(--soft)}
+.status i{width:11px;height:11px;border-radius:50%;background:var(--red)}.status.on i{background:var(--mint)}
+.people{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:10px 0 0;font-weight:600;color:var(--soft)}
+.people b{color:var(--mint);font-size:1.15em}
+.more{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.side{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--edge);border-radius:9px;background:var(--deep);color:var(--text);font:600 1rem "Segoe UI",system-ui,sans-serif;padding:.62em 1.05em;text-decoration:none;cursor:pointer}
+.side:hover{border-color:var(--mint)}
+.side svg{width:22px;height:22px;fill:currentColor}
+.side.discord{background:#5865f2;border-color:#5865f2;color:#fff}.side.discord:hover{background:#4752c4;border-color:#4752c4}
+dialog{width:min(960px,94vw);border:1px solid var(--edge);border-radius:12px;background:var(--deep);color:var(--text);padding:14px;text-align:center}
+dialog::backdrop{background:rgba(0,8,3,.82)}
+video{display:block;width:100%;max-height:76vh;aspect-ratio:854/480;margin-bottom:12px;border-radius:7px;background:#000}
+footer{padding:16px 20px;text-align:center;font-size:.9rem;color:var(--soft);border-top:1px solid var(--edge)}
